@@ -4,5 +4,7 @@
   "moonlit.menu.settings": "Настройки",
   "moonlit.menu.leave": "Хочешь ливнуть?",
   "moonlit.menu.language_ru": "Язык: Русский",
-  "moonlit.menu.language_en": "Язык: English"
+  "moonlit.menu.language_en": "Язык: English",
+  "moonlit.loading.startup": "Запуск Minecraft",
+  "moonlit.loading.world": "Загрузка мира"
 }
