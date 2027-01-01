@@ -146,7 +146,7 @@ tasks.register('generateMenuFrames') {
                 int sx = 890 + (i * 37) % 132
                 int sy = 535 + ((i * 23 + frame * (i % 3 + 1)) % 176)
                 g.setColor(new Color(188, 224, 230, 34 + (i % 4) * 13))
-                g.setStroke(new BasicStroke(1.0f + (i % 3) * 0.65f, BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND))
+                g.setStroke(new BasicStroke((float) (1.0 + (i % 3) * 0.65), BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND))
                 g.draw(new CubicCurve2D.Double(sx, sy, sx - 8, sy + 25, sx + 8, sy + 46, sx + 1, sy + 72))
             }
 
@@ -233,7 +233,7 @@ tasks.register('generateMenuFrames') {
                 g.setColor(moonlit
                         ? new Color(151, 196, 221, alpha)
                         : new Color(101, 156, 194, alpha))
-                g.setStroke(new BasicStroke(1.0f + water.nextFloat() * 2.2f,
+                g.setStroke(new BasicStroke((float) (1.0 + water.nextFloat() * 2.2),
                         BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND))
                 g.draw(new QuadCurve2D.Double(wx, wy, wx + lineWidth * 0.48, wy - 4 + shift * 0.12,
                         wx + lineWidth, wy + 1))
