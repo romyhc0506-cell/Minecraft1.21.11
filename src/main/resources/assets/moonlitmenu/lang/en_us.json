@@ -4,5 +4,7 @@
   "moonlit.menu.settings": "Settings",
   "moonlit.menu.leave": "Leave the game?",
   "moonlit.menu.language_ru": "Language: Russian",
-  "moonlit.menu.language_en": "Language: English"
+  "moonlit.menu.language_en": "Language: English",
+  "moonlit.loading.startup": "Starting Minecraft",
+  "moonlit.loading.world": "Loading world"
 }
