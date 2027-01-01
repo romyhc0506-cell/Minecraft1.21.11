@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "moonlitmenu",
+  "version": "${version}",
+  "name": "Moonlit Menu",
+  "description": "Original animated night-river title screen with glass-style buttons.",
+  "authors": ["Moonlit Menu contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.moonlitmenu.client.MoonlitMenuClient"]
+  },
+  "mixins": ["moonlit-menu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
