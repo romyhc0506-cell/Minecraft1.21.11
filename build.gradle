@@ -271,7 +271,7 @@ tasks.register('generateMenuFrames') {
 
             // Subtle vignette keeps attention on the title and controls.
             g.setPaint(new RadialGradientPaint(
-                    new java.awt.geom.Point2D.Float(width / 2f, height / 2f), 1180f,
+                    new java.awt.geom.Point2D.Float((float) (width / 2.0), (float) (height / 2.0)), 1180f,
                     [0f, 0.68f, 1f] as float[],
                     [new Color(0, 0, 0, 0), new Color(0, 0, 0, 26), new Color(0, 0, 0, 115)] as Color[]
             ))
