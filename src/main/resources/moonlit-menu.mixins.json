@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.moonlitmenu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleScreenMixin",
+    "ScreenBackgroundMixin",
+    "LanguageOptionsScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
