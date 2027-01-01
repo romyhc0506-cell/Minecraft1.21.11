@@ -159,10 +159,6 @@ tasks.register('generateMenuFrames') {
     }
 }
 
-tasks.named('sourcesJar') {
-    dependsOn tasks.named('generateMenuFrames')
-}
-
 tasks.named('processResources') {
     dependsOn tasks.named('generateMenuFrames')
     inputs.property 'version', project.version
@@ -179,7 +175,6 @@ tasks.withType(JavaCompile).configureEach {
 java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
-    withSourcesJar()
 }
 
 jar {
