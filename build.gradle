@@ -159,6 +159,10 @@ tasks.register('generateMenuFrames') {
     }
 }
 
+tasks.named('sourcesJar') {
+    dependsOn tasks.named('generateMenuFrames')
+}
+
 tasks.named('processResources') {
     dependsOn tasks.named('generateMenuFrames')
     inputs.property 'version', project.version
