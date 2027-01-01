@@ -7,7 +7,9 @@
     "ScreenBackgroundMixin",
     "LanguageOptionsScreenMixin",
     "LogoDrawerMixin",
-    "SplashTextRendererMixin"
+    "SplashTextRendererMixin",
+    "SplashOverlayMixin",
+    "LevelLoadingScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 1
