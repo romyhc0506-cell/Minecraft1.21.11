@@ -5,7 +5,9 @@
   "client": [
     "TitleScreenMixin",
     "ScreenBackgroundMixin",
-    "LanguageOptionsScreenMixin"
+    "LanguageOptionsScreenMixin",
+    "LogoDrawerMixin",
+    "SplashTextRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
